@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Salt and Cinder: a canvas-painted point-and-click adventure in three scenes. Unlock the tide gate, fill the reservoir, raise the lens, light the lamp.">
+<title>Salt &amp; Cinder: The Tide-Locked Observatory — 3 Painted Scenes, 4 Verbs, 21 Hotspots, 1 Puzzle Chain, 1 Lit Lens</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0e1c; }
+  body { display: grid; place-items: center; }
+  #game {
+    width: min(100vw, calc(100vh * 1.6));
+    height: min(100vh, calc(100vw / 1.6));
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+    background: #101736;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"
+  aria-label="Salt and Cinder, a point and click adventure. Click hotspots, choose Look Take Use or Talk, carry objects in the inventory strip, and relight the tide-locked observatory lens. Arrow keys or WASD walk, E interacts, 1 to 4 choose verbs, H shows a hint."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
